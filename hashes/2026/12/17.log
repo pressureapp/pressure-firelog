@@ -1,1 +1,2 @@
 EXIT  7851c348-3cf3-4bd3-a029-beb590e54ebc  flow-v1  BINANCE:ETHUSD  exit_price=1429.29  exit_reason=initial_stop  realized_r=-1.1831  2026-12-17T12:00:08.479Z
+EXIT  41e3b22b-93b4-49c2-9d20-180fd5d77b5e  surge-v1  BINANCE:SOLUSD  exit_price=56.86000000000001  exit_reason=trailing_stop  realized_r=-0.1992  2026-12-19T04:00:10.612Z
